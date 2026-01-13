@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DreamProperties")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+91b205697a9a5f86a2741bb505ba342541ba8dec")]
 [assembly: System.Reflection.AssemblyProductAttribute("DreamProperties")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DreamProperties")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
